@@ -1,0 +1,69 @@
+Set-Location "D:\AI_Project\baoding-foodmap"
+
+@'
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Model cache and downloaded weights
+.cache/
+huggingface/
+models_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Local data: do not publish unverified datasets
+data/*
+!data/README.md
+!data/samples/
+data/samples/*
+!data/samples/README.md
+!data/samples/*.csv
+
+# Generated indexes
+*.faiss
+*.npy
+
+# Logs
+*.log
+
+# Local backups
+app_backup*.py
+app_before_*.py
+*_backup_*.py
+embedding_model_before_id_fix.py
+
+# Temporary files
+*.tmp
+*.bak
+'@ | Set-Content ".\.gitignore" -Encoding UTF8
+
+Write-Host "已创建 .gitignore" -ForegroundColor Green
